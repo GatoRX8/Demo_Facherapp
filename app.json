@@ -1,0 +1,37 @@
+{
+  "expo": {
+    "name": "Ace Ride",
+    "slug": "ace-ride",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#FF6B35"
+    },
+    "updates": {
+      "fallbackToCacheTimeout": 0
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.aceride.app"
+    },
+    "android": {
+      "backgroundColor": "#FF6B35",
+      "package": "com.aceride.app",
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "CAMERA"
+      ]
+    },
+    "plugins": [
+      "expo-location",
+      "expo-font"
+    ],
+    "sdkVersion": "54.0.0"
+  }
+}
